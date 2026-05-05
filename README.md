@@ -1,4 +1,4 @@
-# 🌍 AI Travel Planner Agent（AI旅行规划助手）
+# AI Travel Planner Agent（AI旅行规划助手）
 
 一个基于 LLM 的智能旅游规划系统，支持用户通过自然语言输入需求，自动完成**任务拆解 → 工具调用 → 行程生成 → 结果优化**的完整闭环。
 
